@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- Zac Woodward -- December 10, 2026 -- Our Wishes -->
+
+<!-- Header/Top of Page -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+    <link href="final.css" rel="stylesheet">
+
+  <title>Woodward-Heitzman</title>
+  <meta name="description" content="Woodward/Bayani-Heitzman Wedding">
+  <meta name="author" content="Zac Woodward">
+</head>
+
+
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Details</a></li>
+      <li><a href="abbyzac.html">Abby & Zac</a> </li>
+      <li><a href="ourwishes.html">Our Wishes</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="rsvp.html">RSVP</a></li>
+    </ul>
+  </nav>
+
+
+
+
+<!-- Main Page -->
+  <header class="pageHeader">
+    <h3>RSVP</h3>
+  </header>
+
+
+  <main>
+
+  <section class="contactUs">
+  <h4>RSVP Form:</h4>
+
+  <form method="post" action="https://webdevbasics.net/scripts/demo.php">
+
+    <fieldset>
+      <legend>Guest Information</legend>
+      <label for="firstName">First Name:</label>
+      <input type="text" id="firstName" name="firstName" maxlength="30" required>
+
+      <label for="lastName">Last Name:</label>
+      <input type="text" id="lastName" name="lastName" maxlength="30" required>
+    </fieldset>
+
+
+    <fieldset>
+      <legend>Wedding Attendance</legend>
+      <p>Will you be attending the wedding ceremony?</p>
+      <input type="radio" id="attending" name="attendance" value="Yes" required>
+      <label for="attending">Yes</label>
+
+      <input type="radio" id="notattending" name="attendance" value="No">
+      <label for="notattending">No</label>
+    </fieldset>
+
+
+    <fieldset>
+      <legend>Additional Information</legend>
+
+      <label for="meal">Meal Preference:</label>
+      <select id="meal" name="meal">
+        <option value="">Please select</option>
+        <option value="ChickenAdobo">Chicken Adobo</option>
+        <option value="Steak">Steak</option>
+        <option value="Shakshuka">Shakshuka (Vegetarian)</option>
+      </select>
+
+      <label for="rsvpDate">Date of RSVP:</label>
+      <input type="date" id="rsvpDate" name="rsvpDate" required>
+
+      <label for="comments">Additional Members of Party:</label>
+      <textarea id="comments" name="comments" rows="4" cols="40" placeholder="If you need to RSVP for someone else, include their first name, last name and meal preference."></textarea>
+    </fieldset>
+
+    <button type="submit">Submit RSVP</button>
+    <button type="reset">Reset Form</button>
+
+  </form>
+</section>
+
+  </main>
+
+  <footer>
+    <p>&copy;2026 JCCC Web Development Department</p>
+  </footer>
+</body>
+</html>
